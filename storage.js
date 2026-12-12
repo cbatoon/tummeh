@@ -58,8 +58,7 @@ export const saveDishes = async (username, dishes) => {
   }
 };
 
-// have to save location/restaurant to cache so that the app does not send too many requests to overpass api
-// crazy right???
+// load bearing cache keeping my project from breaking
 export const loadRestaurantCache = async () => {
   try {
     const json = await AsyncStorage.getItem('restaurantCache');
